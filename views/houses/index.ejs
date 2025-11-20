@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+</head>
+<body>
+    <h1><%= title %></h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Cím</th>
+            <th>Leírás</th>
+            <th>Ár</th>
+            <th>Település</th>
+            <th>Kép</th>
+        </tr>
+        <% for(house of houses) {%>
+            <tr>
+                <td><%= house.id %></td>
+                <td><%= house.title %></td>
+                <td><%= house.description %></td>
+                <td><%= house.price %></td>
+                <td><%= house.location %></td>
+                <td><%= house.imageUrl %></td>
+            </tr>
+        <% } %>
+    </table>
+    <button onclick="document.location='http://localhost:3000/houses/create'">Új ház hozzáadása</button>
+</body>
+</html>
